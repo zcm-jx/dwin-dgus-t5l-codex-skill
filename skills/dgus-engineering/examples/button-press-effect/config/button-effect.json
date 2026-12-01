@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "format": "DGUS_13_TOUCH",
+  "records": [
+    {
+      "page_id": "0x0000",
+      "tp_code": "0xFE05",
+      "record_length": 32,
+      "kind": "key_return",
+      "fields": {
+        "xs": "0x0104",
+        "ys": "0x00CD",
+        "xe": "0x021C",
+        "ye": "0x011D",
+        "pic_next": "0x0002",
+        "pic_on": "0x0001",
+        "vp": "0x1000",
+        "key_code": "0x0001"
+      }
+    }
+  ]
+}

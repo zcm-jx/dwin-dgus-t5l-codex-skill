@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+  <rect width="800" height="480" fill="#f3f7fb"/>
+  <rect width="800" height="72" fill="#17324d"/>
+  <text x="40" y="46" fill="#ffffff" font-family="Arial, Microsoft YaHei, sans-serif" font-size="30" font-weight="700">DGUS Button Demo</text>
+  <text x="760" y="45" text-anchor="end" fill="#b9d8f2" font-family="Arial, Microsoft YaHei, sans-serif" font-size="20">P02 NEXT</text>
+  <rect x="120" y="128" width="560" height="270" rx="24" fill="#ffffff" stroke="#d3e2ef" stroke-width="3"/>
+  <circle cx="400" cy="230" r="36" fill="#2f9e75"/>
+  <path d="M382 230l12 12 26-28" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="400" y="305" text-anchor="middle" fill="#235f49" font-family="Arial, Microsoft YaHei, sans-serif" font-size="30" font-weight="700">已进入下一页</text>
+  <text x="400" y="447" text-anchor="middle" fill="#70869a" font-family="Arial, Microsoft YaHei, sans-serif" font-size="20">动作完成后由 Pic_Next 切到页面 0x0002</text>
+</svg>

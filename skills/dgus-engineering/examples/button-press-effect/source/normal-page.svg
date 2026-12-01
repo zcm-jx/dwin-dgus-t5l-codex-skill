@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#17324d" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="480" fill="#f3f7fb"/>
+  <rect width="800" height="72" fill="#17324d"/>
+  <text x="40" y="46" fill="#ffffff" font-family="Arial, Microsoft YaHei, sans-serif" font-size="30" font-weight="700">DGUS Button Demo</text>
+  <text x="760" y="45" text-anchor="end" fill="#b9d8f2" font-family="Arial, Microsoft YaHei, sans-serif" font-size="20">P00 NORMAL</text>
+  <rect x="120" y="128" width="560" height="270" rx="24" fill="#ffffff" stroke="#d3e2ef" stroke-width="3"/>
+  <text x="400" y="178" text-anchor="middle" fill="#5d7287" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24">正常态页面 / 未按下</text>
+  <rect x="260" y="205" width="280" height="80" rx="14" fill="#ffffff" stroke="#2e75b6" stroke-width="4" filter="url(#shadow)"/>
+  <text x="400" y="257" text-anchor="middle" fill="#1d527f" font-family="Arial, Microsoft YaHei, sans-serif" font-size="34" font-weight="700">开始</text>
+  <text x="400" y="447" text-anchor="middle" fill="#70869a" font-family="Arial, Microsoft YaHei, sans-serif" font-size="20">按下后由 Pic_On 切到页面 0x0001</text>
+</svg>

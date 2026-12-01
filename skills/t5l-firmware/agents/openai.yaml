@@ -1,0 +1,4 @@
+interface:
+  display_name: "T5L 固件与 VP"
+  short_description: "索引 C51 工程风格、页面服务、通信调度、VP 结构布局与 NOR OTA"
+  default_prompt: "使用 $t5l-firmware 沿用现有 C51 风格，定位页面、服务和 VP 契约并完成有依据的验证。"

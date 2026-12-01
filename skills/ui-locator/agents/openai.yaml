@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI 控件像素级识图"
+  short_description: "GPT-6.1 Terra 子代理并发识图、MD5 增量更新与 OpenCV 三路像素精修"
+  default_prompt: "使用 $ui-locator 调度 GPT-6.1 Terra 子代理并发识别目标目录的串口屏 UI 底图，再运行 OpenCV 三路像素精修，输出 controls.json 和 preview 验收图。"

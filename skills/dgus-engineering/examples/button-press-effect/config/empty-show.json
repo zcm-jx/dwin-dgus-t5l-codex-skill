@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "format": "DGUS_14_SHOW",
+  "header": {
+    "page_id_max": "0x0002"
+  },
+  "pages": {}
+}

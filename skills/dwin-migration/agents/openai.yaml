@@ -1,0 +1,4 @@
+interface:
+  display_name: "迪文迁移与兼容"
+  short_description: "区分大彩协议兼容与 T5L 转 T5F，按分支索引迁移知识和验证边界"
+  default_prompt: "使用 $dwin-migration 先明确迁移方向，再核对协议、VP、驱动、资源与实际验证范围。"

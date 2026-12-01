@@ -1,0 +1,4 @@
+interface:
+  display_name: "DGUS 工程与资源"
+  short_description: "按任务索引 DGUS 页面控件、VP/SP、BIN/JSON、ICL 与点阵灰度字库"
+  default_prompt: "使用 $dgus-engineering 按任务索引选择专题与工具，处理 DGUS 工程、控件或资源；保持既有数据契约与交付边界。"

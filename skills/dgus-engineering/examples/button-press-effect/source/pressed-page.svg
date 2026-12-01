@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+  <rect width="800" height="480" fill="#f3f7fb"/>
+  <rect width="800" height="72" fill="#17324d"/>
+  <text x="40" y="46" fill="#ffffff" font-family="Arial, Microsoft YaHei, sans-serif" font-size="30" font-weight="700">DGUS Button Demo</text>
+  <text x="760" y="45" text-anchor="end" fill="#b9d8f2" font-family="Arial, Microsoft YaHei, sans-serif" font-size="20">P01 PRESSED</text>
+  <rect x="120" y="128" width="560" height="270" rx="24" fill="#ffffff" stroke="#d3e2ef" stroke-width="3"/>
+  <text x="400" y="178" text-anchor="middle" fill="#5d7287" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24">按下态页面 / Pic_On</text>
+  <rect x="260" y="205" width="280" height="80" rx="14" fill="#245c92" stroke="#163b64" stroke-width="4"/>
+  <rect x="275" y="220" width="250" height="50" rx="9" fill="#1e4e7c" opacity="0.5"/>
+  <text x="400" y="257" text-anchor="middle" fill="#ffffff" font-family="Arial, Microsoft YaHei, sans-serif" font-size="34" font-weight="700">开始</text>
+  <text x="400" y="447" text-anchor="middle" fill="#70869a" font-family="Arial, Microsoft YaHei, sans-serif" font-size="20">按压期间显示页面 0x0001</text>
+</svg>
